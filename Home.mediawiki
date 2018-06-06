@@ -15,4 +15,9 @@ Welcome to the PlaySoundOnJoin wiki!
 /psoj volume [volume] 恐らく0.0-1.0の間で指定できます。<br>
 /psoj pitch  [pitch] 恐らく0.0-2.0です。<br>
 /psoj help ヘルプページを表示します。<br>
-/psoj reload コンフィグを読み込みます。<br>
+/psoj reload コンフィグを再読み込みします。<br>
+また、sound,volume,pitchには
+「default」が用意されており、レベルアップの音を通常音量とボリュームで流すように設定できます。下のように実行してください。
+/psoj sound default
+/psoj volume default
+/psoj pitch defaule
