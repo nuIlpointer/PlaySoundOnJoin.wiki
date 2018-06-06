@@ -2,6 +2,7 @@ Welcome to the PlaySoundOnJoin wiki!
 ==はじめに==
 このプラグインはプレイヤーが参加した際に音を「指定された音量、ピッチ」で流すプラグインです。
 プラグインに問題があった場合は開発者の[[Twitter|https://twitter.com/nuilpointer]]へご連絡ください。
+動作検証は「Spigot 1.12.2」で確認済みです。
 ==ダウンロード==
 現在の最新リリースは1.0.0です。<br>
 最新バージョンは[[こちら|https://github.com/nuIlpointer/PlaySoundOnJoin/releases/download/1.0.0/PlaySoundOnJoin_1.0.0.jar]]<br>
