@@ -1,0 +1,18 @@
+Welcome to the PlaySoundOnJoin wiki!
+==はじめに==
+このプラグインはプレイヤーが参加した際に音を「指定された音量、ピッチ」で流すプラグインです。
+プラグインに問題があった場合は開発者の[[Twitter|https://twitter.com/nuilpointer]]へご連絡ください。
+==ダウンロード==
+最新バージョンは[[こちら|https://github.com/nuIlpointer/PlaySoundOnJoin/releases/download/1.0.0/PlaySoundOnJoin_1.0.0.jar]] 1.0.0です。<br>
+
+リリース一覧は[[こちら|https://github.com/nuIlpointer/PlaySoundOnJoin/releases]]<br>
+==使用方法==
+・プラグインを/plugin直下に配置します。<br>
+・reloadをします。 <br>
+・準備完了です。 <br>
+==コマンド==
+/psoj sound [soundId] MinecraftのサウンドIDを指定して音を変更できます。<br>
+/psoj volume [volume] 恐らく0.0-1.0の間で指定できます。<br>
+/psoj pitch  [pitch] 恐らく0.0-2.0です。<br>
+/psoj help ヘルプページを表示します。<br>
+/psoj reload コンフィグを読み込みます。<br>
