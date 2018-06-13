@@ -18,7 +18,7 @@ Welcome to the PlaySoundOnJoin wiki!
 /psoj help ヘルプページを表示します。<br>
 /psoj reload コンフィグを再読み込みします。<br>
 また、sound,volume,pitchには
-「default」が用意されており、レベルアップの音を通常音量とボリュームで流すように設定できます。下のように実行してください。
-/psoj sound default
-/psoj volume default
-/psoj pitch defaule
+「default」が用意されており、 <br>レベルアップの音を通常音量とボリュームで流すように設定できます。下のように実行してください。 <br>
+/psoj sound default <br>
+/psoj volume default <br>
+/psoj pitch default <br>
